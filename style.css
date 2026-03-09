@@ -1,0 +1,548 @@
+/* BODY */
+
+body{
+margin:0;
+font-family:Verdana;
+background:linear-gradient(135deg,#000000,#1a1a2e,#16213e,#0f3460,#533483);
+color:white;
+}
+
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:linear-gradient(135deg,#000000,#1a1a2e,#16213e,#0f3460,#533483);;
+border-bottom:3px solid #ff512f;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:10px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#ff512f;
+}
+
+.logo{
+font-size:26px;
+color:#ffeb3b;
+}
+
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:100px;
+background:linear-gradient(120deg,#ff512f,#dd2476,#6a11cb);
+}
+
+.hero h2{
+font-size:45px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.hero input{
+padding:12px;
+width:250px;
+border-radius:25px;
+border:none;
+margin-right:10px;
+}
+
+.btn{
+padding:12px 25px;
+border:none;
+background:#ffeb3b;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+
+/* COURSES */
+
+/* COURSES SECTION */
+
+.courses{
+padding:70px;
+text-align:center;
+}
+
+
+/* TITLE */
+
+.courses .title{
+font-size:32px;
+margin-bottom:40px;
+color:white;
+}
+
+
+/* COURSE BOX CONTAINER */
+
+.course-box{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:35px;
+max-width:1300px;
+margin:auto;
+}
+
+
+/* COURSE CARD */
+
+.card{
+
+width:220px;
+
+padding:30px;
+
+background:linear-gradient(135deg,#ff512f,#dd2476);
+
+border-radius:20px;
+
+box-shadow:0 15px 30px rgba(0,0,0,0.6);
+
+transition:0.4s;
+
+text-align:center;
+
+}
+
+
+/* HOVER EFFECT */
+
+.card:hover{
+transform:scale(1.08);
+}
+
+
+/* COURSE TITLE */
+
+.card h3{
+color:white;
+margin-bottom:10px;
+}
+
+
+/* COURSE DESCRIPTION */
+
+.card p{
+color:#f0f0f0;
+margin-bottom:20px;
+}
+
+
+/* ENROLL BUTTON */
+
+.card button{
+
+padding:12px 35px;
+
+border:none;
+
+border-radius:40px;
+
+background:linear-gradient(45deg,#6a11cb,#2575fc);
+
+color:black;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.4s;
+
+}
+
+
+/* BUTTON HOVER */
+
+.card button:hover{
+
+background:linear-gradient(45deg,#00f260,#0575e6);
+
+transform:scale(1.1);
+
+box-shadow:0 0 12px rgba(0,0,0,0.7);
+
+}
+/* CONTACT SECTION */
+
+.contact{
+padding:80px;
+text-align:center;
+}
+
+
+/* FORM CARD */
+
+.contact form{
+
+width:350px;
+
+margin:auto;
+
+padding:40px;
+
+border-radius:20px;
+
+background:linear-gradient(135deg,#ff512f,#dd2476,#6a11cb);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.6);
+
+transition:0.4s;
+
+}
+
+.contact form:hover{
+transform:scale(1.05);
+}
+
+
+/* INPUT FIELDS */
+
+.contact input,
+.contact textarea{
+
+display:block;
+
+width:100%;
+
+padding:12px;
+
+margin:12px 0;
+
+border:none;
+
+border-radius:20px;
+
+outline:none;
+
+}
+
+
+/* TEXTAREA */
+
+.contact textarea{
+height:120px;
+}
+
+
+/* BUTTON */
+
+.contact button{
+
+width:100%;
+
+padding:12px;
+
+border:none;
+
+border-radius:30px;
+
+background:linear-gradient(45deg,#00f260,#0575e6);
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.4s;
+
+}
+
+
+/* BUTTON HOVER */
+
+.contact button:hover{
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+transform:scale(1.05);
+
+box-shadow:0 0 15px rgba(0,0,0,0.7);
+
+}
+
+.card{
+width:220px;
+padding:25px;
+background:linear-gradient(135deg,#ff512f,#dd2476);
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,1);
+transition:1.5s;
+}
+
+.card:hover{
+transform:scale(1.2);
+}
+
+.card button{
+background:linear-gradient(120deg,#6a11cb,#2575fc);
+padding:20px;
+width:200px;
+margin:auto;
+border-radius:100px;
+}
+
+.card button:hover{
+transform:scale(1.1);
+}
+
+.card button:hover{
+background:linear-gradient(45deg,#ff512f,#dd2476,#6a11cb);
+transition:1.5s;
+}
+
+
+/* TEACHERS */
+
+.teachers{
+padding:60px;
+text-align:center;
+}
+
+.teacher-box{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.teacher{
+background:rgba(0,0,0,0.6);
+padding:20px;
+border-radius:15px;
+width:200px;
+box-shadow:0 5px 15px rgba(0,0,0,1);
+transition:1.5s;
+border-radius:80px;
+}
+.teacher:hover{
+transform:scale(1.2);
+}
+
+.teacher img{
+width:90px;
+border-radius:50%;
+border:3px solid #ff512f;
+}
+
+
+/* DASHBOARD */
+
+.dashboard{
+padding:60px;
+text-align:center;
+}
+
+.dashbox{
+background:linear-gradient(120deg,#6a11cb,#2575fc);
+padding:30px;
+width:300px;
+margin:auto;
+border-radius:100px;
+transition:1.5s;
+}
+.dashbox:hover{
+transform:scale(1.1);
+}
+
+.dashbox ul{
+list-style:none;
+padding:0;
+}
+
+.dashbox li{
+margin:8px 0;
+}
+
+
+/* CONTINUE LEARNING BUTTON */
+
+.dashbox button{
+padding:12px 25px;
+border:none;
+border-radius:25px;
+font-size:15px;
+font-weight:bold;
+cursor:pointer;
+background:linear-gradient(45deg,#ff512f,#dd2476,#6a11cb);
+color:white;
+transition:0.4s;
+margin-top:15px;
+border-radius:100px;
+}
+
+.dashbox button:hover{
+background:linear-gradient(45deg,#00f260,#0575e6);
+transform:scale(1.1);
+box-shadow:0 0 15px #ff512f;
+}
+
+
+/* LOGIN */
+.login{
+padding:80px;
+text-align:center;
+}
+
+
+/* LOGIN BOX */
+
+.login-box{
+
+width:320px;
+
+margin:auto;
+
+padding:40px;
+
+border-radius:20px;
+
+background:linear-gradient(135deg,#ff512f,#dd2476,#6a11cb);
+
+box-shadow:0 15px 35px rgba(0,0,0,0.6);
+
+transition:0.4s;
+
+}
+
+.login-box:hover{
+transform:scale(1.05);
+}
+
+
+/* INPUT FIELDS */
+
+.login-box input{
+
+display:block;
+
+width:90%;
+
+padding:12px;
+
+margin:12px 0;
+
+border:none;
+
+border-radius:25px;
+
+outline:none;
+
+}
+
+
+/* LOGIN BUTTON */
+
+.login-box button{
+
+width:80%;
+
+padding:12px;
+
+border:none;
+
+border-radius:30px;
+
+background:linear-gradient(45deg,#00f260,#0575e6);
+
+color:white;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.4s;
+
+}
+
+
+/* BUTTON HOVER */
+
+.login-box button:hover{
+
+background:linear-gradient(45deg,#ff512f,#dd2476);
+
+transform:scale(1.05);
+
+box-shadow:0 0 12px rgba(0,0,0,0.7);
+
+}
+
+/* CONTACT */
+
+.contact{
+padding:60px;
+text-align:center;
+}
+
+.contact input,
+.contact textarea{
+display:block;
+margin:19px auto;
+padding:20px;
+width:300px;
+border-radius:15px;
+border:none;
+}
+
+.contact textarea{
+height:100px;
+}
+
+.contact button{
+padding:10px 20px;
+background:#6a11cb;
+color:white;
+border:none;
+border-radius:100px;
+cursor:pointer;
+}
+
+.contact button:hover{
+background:linear-gradient(45deg,#00f260,#0575e6);
+transform:scale(1.1);
+box-shadow:0 0 15px #ff512f;
+}
+
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:black;
+border-top:3px solid #ff512f;
+}
